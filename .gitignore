@@ -1,9 +1,13 @@
 venv/
+.venv/
 __pycache__/
-*.pyc
+*.py[cod]
 build/
 dist/
 *.spec
 *.db
+*.sqlite3
 logs/
 .pytest_cache/
+.coverage
+.DS_Store
